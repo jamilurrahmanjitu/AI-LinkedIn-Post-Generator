@@ -74,4 +74,4 @@ Run the notebook in Google Colab.
 
 ## Author
 
-[Your Name]
+[Jamilur Rahman]
